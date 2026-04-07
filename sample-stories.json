@@ -1,0 +1,24 @@
+[
+  {
+    "id": "001",
+    "content": {
+      "situation": "Describe the situation here...",
+      "challenge": "Describe the challenge here...",
+      "decision": "Describe the decision here...",
+      "outcome": "Describe the outcome here...",
+      "lesson": "Describe the lesson here...",
+      "ceoInsight": "Describe the CEO insight here..."
+    }
+  },
+  {
+    "id": "002",
+    "content": {
+      "situation": "...",
+      "challenge": "...",
+      "decision": "...",
+      "outcome": "...",
+      "lesson": "...",
+      "ceoInsight": "..."
+    }
+  }
+]
